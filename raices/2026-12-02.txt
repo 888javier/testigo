@@ -1,0 +1,3 @@
+Testigo externo — 2026-12-02
+raiz: 0f0267cb8565f31857e5289a294b16e008aa27ad2662427bf00ab7ccad7b9b1b
+MEMORY.md: 938c9d29d2c9d2133aa788cea7a4a48ef1a99f30fd44c168d2ce5dad0426eacd
